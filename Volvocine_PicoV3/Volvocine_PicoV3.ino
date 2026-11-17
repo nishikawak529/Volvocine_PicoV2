@@ -35,8 +35,8 @@ namespace DemoConfig {
   // --- 周波数・フィードバックゲイン ---
   // Ino初期値: omega = 3.0*PI rad/s (~9.42 rad/s, 1.5 Hz), kappa = 1.0f
   // サーバー設定値 (ServerResponse.py): default_omega = 2.5*PI rad/s (~7.85 rad/s, 1.25 Hz), kappa = 0.0f
-  constexpr float OMEGA = 3.0f * 3.14159265f;
-  constexpr float KAPPA = 1.0f;       // フィードバックゲイン (開始5秒後に kappa_now に反映)
+  constexpr float OMEGA = 2.5f * 3.14159265f;
+  constexpr float KAPPA = 5.0f;       // フィードバックゲイン (開始5秒後に kappa_now に反映)
   constexpr float KAPPA_INIT = 0.0f;  // 起動/再開直後 (最初の5秒間) のゲイン
 
   // --- サーボモータ設定 ---
@@ -50,7 +50,7 @@ namespace DemoConfig {
   // Ino初期値: tau = 1.0s, gain = 1.0, omega_gain = 0.0, min_amp_ratio = 0.1
   // サーバー設定値: tau = 0.0s, gain = 0.0, omega_gain = -0.0, min_amp_ratio = 0.6
   constexpr float LIGHT_TAU_SEC = 1.0f;
-  constexpr float LIGHT_FEEDBACK_GAIN = 1.0f;
+  constexpr float LIGHT_FEEDBACK_GAIN = 0.0f;
   constexpr float LIGHT_FEEDBACK_OMEGA_GAIN = 0.0f;
   constexpr float MIN_AMPLITUDE_RATIO = 0.1f;
   constexpr float FEEDBACK_TAU_SEC = 1.0f;
@@ -69,7 +69,7 @@ namespace DemoConfig {
   constexpr int PRC_HARMONICS = 1;
   // 既存初期値: 全てゼロ (未設定時は曲げセンサのフィードバック効果 zPrc = 0)
   const float PRC_COS_COEFFS[PRC_MAX_HARMONICS + 1] = {0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f};
-  const float PRC_SIN_COEFFS[PRC_MAX_HARMONICS + 1] = {0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f};
+  const float PRC_SIN_COEFFS[PRC_MAX_HARMONICS + 1] = {0.0f, -1.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f};
 
   // 【PRCプリセット参考】
   // 1) 1次正弦波フォールバック (agent_config.cpp フォールバック相当):
