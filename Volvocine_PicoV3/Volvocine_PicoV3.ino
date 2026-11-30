@@ -20,7 +20,7 @@
 // ==========================================
 // 動作モード設定
 // ==========================================
-constexpr bool DEMO_MODE = true;
+constexpr bool DEMO_MODE = false;
 constexpr bool USE_WIFI = !DEMO_MODE;
 constexpr bool ENABLE_LOGGING = !DEMO_MODE;
 
