@@ -8,7 +8,7 @@ omega_values = {
     0: 3.14 * 2.4,    # エージェント12の周波数
 }
 #default_omega = 3.14 * 2.5 # デフォルト周波数（未定義IDの場合）
-default_omega = 3.14 * 3.0 # デフォルト周波数（未定義IDの場合）
+default_omega = 3.14 * 1.5 # デフォルト周波数（未定義IDの場合）
 
 # 光センサ・フィードバック制御パラメータ (全エージェント共通)
 light_tau_sec = 0.0             # 光センサ一次遅れフィルタの時定数 [s] (0.0でフィルタなし)
@@ -24,7 +24,7 @@ initial_phase_values = {
 default_initial_phase = "random"  # 未定義エージェント用のデフォルト初期位相
 
 feedback_tau_sec = 0.0  # (その他/元々の) 一次遅れフィルタの時定数 [s]
-kappa = 7       # フィードバックゲイン
+kappa = 5       # フィードバックゲイン
 alpha = -3.14*1.0
 servo_center = 70.0  # サーボ中心角度
 servo_amplitude = 50.0 # サーボ振幅
