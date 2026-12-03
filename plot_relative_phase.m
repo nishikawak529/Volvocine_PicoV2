@@ -42,19 +42,19 @@ function varargout = plot_relative_phase(dirpath, csv_rank_from_latest, n_second
         %dirpath = fullfile('VolBotVideo','m5sinz\GX011346');
         %dirpath = fullfile('VolBotVideo','m5sinz\GX011357');
         %dirpath = fullfile('VolBotVideo','m10sinz\GX011407');
-        dirpath = fullfile('merged_chunks_organized','2026-07-01');
+        dirpath = fullfile('merged_chunks_organized','2026-12-03');
         %dirpath = fullfile('merged_chunks_organized','2026-07-13');
         %dirpath = fullfile('EstimateF','Spring5/250');
         %dirpath = fullfile('EstimateQ','VerifyZopt/Spring3/w1/250');
     end
     if nargin < 2 || isempty(csv_rank_from_latest)
-        csv_rank_from_latest = 7;
+        csv_rank_from_latest = 8;
     end
     if nargin < 3 || isempty(n_seconds_to_cut)
-        n_seconds_to_cut = 5.1;
+        n_seconds_to_cut = 5;
     end
     if nargin < 4 || isempty(plot_duration)
-        plot_duration =65.1;
+        plot_duration =125;
     end
     if nargin < 5 || isempty(apply_filter)
         apply_filter = true;
